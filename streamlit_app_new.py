@@ -180,7 +180,7 @@ st.markdown("""
         top: -2px;
     }
     
-    /* Custom selectbox text wrapping & visibility overrides */
+    /* Custom selectbox text wrapping & navy blue color */
     div[data-testid="stSelectbox"] {
         height: auto !important;
         margin-bottom: 0.75rem;
@@ -195,6 +195,7 @@ st.markdown("""
         white-space: normal !important;
         word-break: break-word !important;
         overflow-wrap: break-word !important;
+        color: #000080 !important;
     }
     div[data-baseweb="select"] [data-testid="stMarkdownContainer"] p,
     div[data-baseweb="select"] span,
@@ -204,9 +205,11 @@ st.markdown("""
         overflow-wrap: break-word !important;
         text-overflow: unset !important;
         line-height: 1.4 !important;
+        color: #000080 !important;
+        font-weight: 500;
     }
     
-    /* Dropdown popover list items */
+    /* Dropdown popover list items - navy blue text */
     div[data-baseweb="popover"],
     div[data-baseweb="popover"] > div {
         max-width: 95vw !important;
@@ -217,8 +220,10 @@ st.markdown("""
     }
     div[data-baseweb="popover"] li,
     div[data-baseweb="popover"] [role="option"],
+    div[data-baseweb="popover"] span,
     ul[role="listbox"] li,
-    ul[role="listbox"] div[role="option"] {
+    ul[role="listbox"] div[role="option"],
+    ul[role="listbox"] [data-testid="stMarkdownContainer"] p {
         white-space: normal !important;
         word-break: break-word !important;
         overflow-wrap: break-word !important;
@@ -227,6 +232,8 @@ st.markdown("""
         line-height: 1.45 !important;
         padding: 10px 14px !important;
         border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+        color: #000080 !important;
+        font-weight: 500;
     }
     div[data-baseweb="popover"] li:last-child,
     div[data-baseweb="popover"] [role="option"]:last-child,
@@ -302,7 +309,8 @@ if not st.session_state.authenticated:
     st.markdown("""
     <div class="disclaimer">
         ⚠️ สำหรับแพทย์และบุคลากรทางการแพทย์ที่ได้รับอนุญาตเท่านั้น<br>
-        PrePro App: แนวทางการจัดการผู้ป่วยได้รับยาต้านเกล็ดเลือด/ยาต้านการแข็งตัวของเลือดก่อนทำหัตถการ
+        PrePro App: แนวทางการจัดการผู้ป่วยได้รับยาต้านเกล็ดเลือด/ยาต้านการแข็งตัวของเลือดก่อนทำหัตถการ<br>
+        เกณฑ์สำหรับใช้ใน รพ. ศิริราช
     </div>
     """, unsafe_allow_html=True)
     st.stop()
@@ -638,7 +646,7 @@ with tab_main:
             </div>
             """, unsafe_allow_html=True)
 
-    st.markdown('<div class="disclaimer">⚠️ ข้อจำกัดความรับผิดชอบ: แอพพลิเคชั่นนี้พัฒนาขึ้นเพื่อประกอบการตัดสินใจของบุคลากรทางการแพทย์เท่านั้น การตัดสินใจรักษาขั้นสุดท้ายขึ้นอยู่กับดุลยพินิจของแพทย์ผู้รักษาและผู้ทำหัตถการ</div>', unsafe_allow_html=True)
+    st.markdown('<div class="disclaimer">⚠️ ข้อจำกัดความรับผิดชอบ: แอพพลิเคชั่นนี้พัฒนาขึ้นเพื่อประกอบการตัดสินใจของบุคลากรทางการแพทย์เท่านั้น การตัดสินใจรักษาขั้นสุดท้ายขึ้นอยู่กับดุลยพินิจของแพทย์ผู้รักษาและผู้ทำหัตถการ<br>เกณฑ์สำหรับใช้ใน รพ. ศิริราช</div>', unsafe_allow_html=True)
 
 
 # =====================================================================
@@ -739,3 +747,5 @@ with tab_resumption:
         </div>
     </div>
     """, unsafe_allow_html=True)
+
+    st.markdown('<div class="disclaimer">⚠️ ข้อจำกัดความรับผิดชอบ: แอพพลิเคชั่นนี้พัฒนาขึ้นเพื่อประกอบการตัดสินใจของบุคลากรทางการแพทย์เท่านั้น การตัดสินใจรักษาขั้นสุดท้ายขึ้นอยู่กับดุลยพินิจของแพทย์ผู้รักษาและผู้ทำหัตถการ<br>เกณฑ์สำหรับใช้ใน รพ. ศิริราช</div>', unsafe_allow_html=True)
