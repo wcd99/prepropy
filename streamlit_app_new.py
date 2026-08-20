@@ -42,6 +42,15 @@ st.markdown("""
             border-color: rgba(255, 255, 255, 0.1) !important;
             color: #E2E8F0 !important;
         }
+        .auth-card {
+            background: rgba(30, 41, 59, 0.85) !important;
+            border-color: rgba(226, 114, 91, 0.4) !important;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4) !important;
+            color: #E2E8F0 !important;
+        }
+        .auth-card div {
+            color: #E2E8F0 !important;
+        }
         .section-header {
             color: #E2725B !important;
         }
@@ -225,6 +234,19 @@ st.markdown("""
         border-bottom: none !important;
     }
     
+    /* Auth Card styling */
+    .auth-card {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-radius: 16px;
+        padding: 1.5rem 1.25rem;
+        border: 1px solid rgba(226, 114, 91, 0.3);
+        box-shadow: 0 8px 24px rgba(149, 157, 165, 0.1);
+        text-align: center;
+        margin-bottom: 1.25rem;
+    }
+    
     /* Footer styling */
     .disclaimer {
         font-size: 0.78rem;
@@ -246,6 +268,52 @@ st.markdown("""
 </div>
 <div class="app-subtitle">แนวทางการจัดการผู้ป่วยได้รับยาต้านเกล็ดเลือด/ยาต้านการแข็งตัวของเลือดก่อนทำหัตถการ</div>
 """, unsafe_allow_html=True)
+
+# --- User Screening / Authentication Gate ---
+if "authenticated" not in st.session_state:
+    st.session_state.authenticated = False
+
+if not st.session_state.authenticated:
+    st.markdown("""
+    <div class="auth-card">
+        <div style="font-size: 2.4rem; margin-bottom: 0.4rem;">🔐</div>
+        <div style="font-size: 1.2rem; font-weight: 700; color: #1E293B; margin-bottom: 0.3rem;">การคัดกรองผู้ใช้งาน (User Screening)</div>
+        <div style="font-size: 0.9rem; color: #64748B;">กรุณาระบุรหัสผ่านเพื่อเข้าใช้งาน PrePro App</div>
+    </div>
+    """, unsafe_allow_html=True)
+    
+    with st.form("auth_form", clear_on_submit=False):
+        access_code = st.text_input(
+            "🔑 รหัสเข้าใช้งาน (Access Code):",
+            type="password",
+            placeholder="กรอกรหัสผ่าน...",
+            help="กรุณากรอกรหัสผ่านเพื่อเริ่มใช้งาน"
+        )
+        submit_btn = st.form_submit_button("เข้าสู่ระบบ (Enter)", use_container_width=True, type="primary")
+        
+        if submit_btn:
+            if access_code.strip().lower() == "warfarin":
+                st.session_state.authenticated = True
+                st.success("✅ ยืนยันรหัสถูกต้อง กำลังเข้าสู่ระบบ...")
+                st.rerun()
+            else:
+                st.error("❌ รหัสผ่านไม่ถูกต้อง กรุณาลองใหม่อีกครั้ง")
+                
+    st.markdown("""
+    <div class="disclaimer">
+        ⚠️ สำหรับแพทย์และบุคลากรทางการแพทย์ที่ได้รับอนุญาตเท่านั้น<br>
+        PrePro App: แนวทางการจัดการผู้ป่วยได้รับยาต้านเกล็ดเลือด/ยาต้านการแข็งตัวของเลือดก่อนทำหัตถการ
+    </div>
+    """, unsafe_allow_html=True)
+    st.stop()
+
+# Sidebar user status & logout
+with st.sidebar:
+    st.markdown("### 🔐 ผู้ใช้งาน")
+    st.success("สถานะ: ยืนยันตัวตนเรียบร้อย")
+    if st.button("🔒 ออกจากระบบ (Lock App)", use_container_width=True):
+        st.session_state.authenticated = False
+        st.rerun()
 
 # --- Data Definitions (Tables 1, 2, 3, 4.1, 4.2, 5.1, 5.2, 7, 8) ---
 
