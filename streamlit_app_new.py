@@ -320,13 +320,13 @@ with st.sidebar:
 # Procedures Data grouped by Clinical Category
 procedures_data = {
     "Chest Interventions (ระบบหายใจและทรวงอก)": {
-        "Fiberoptic bronchoscopy with airway inspection": "Minimal",
-        "Fiberoptic bronchoscopy with bronchoalveolar lavage (BAL)": "Minimal",
+        "FOB with airway inspection": "Minimal",
+        "FOB with bronchoalveolar lavage (BAL)": "Minimal",
         "Thoracentesis": "Low-Moderate",
-        "Fiberoptic bronchoscopy with bronchial brushing (simple case)": "Low-Moderate",
+        "FOB with bronchial brushing (simple case)": "Low-Moderate",
         "Endobronchial ultrasound (EBUS) with transbronchial needle aspiration (TBNA) (simple case)": "Low-Moderate",
         "Pleuroscopy without biopsy": "Low-Moderate",
-        "Fiberoptic bronchoscopy with transbronchial lung biopsy or bronchial biopsy": "High",
+        "FOB with transbronchial lung biopsy or bronchial biopsy": "High",
         "Endobronchial ultrasound (EBUS) with biopsy": "High",
         "Rigid bronchoscopy with endobronchial treatment with tumor removal (hot/cold therapy, balloon, stent)": "High",
         "Transthoracic lung biopsy (CT-guided or ultrasound-guided)": "High",
@@ -645,7 +645,7 @@ with tab_main:
 # TAB 2: POST-BLEEDING RESUMPTION CALCULATOR
 # =====================================================================
 with tab_resumption:
-    st.markdown('<div class="section-header">การเริ่มยาใหม่หลังจากควบคุมภาวะเลือดออกได้แล้ว (Tables 7 & 8)</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-header">การเริ่มยาใหม่หลังจากควบคุมภาวะเลือดออกได้แล้ว</div>', unsafe_allow_html=True)
     
     med_type = st.radio(
         "ประเภทของยาที่ต้องการเริ่มใหม่ (Medication Type):",
