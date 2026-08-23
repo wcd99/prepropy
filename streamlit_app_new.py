@@ -332,16 +332,16 @@ procedures_data = {
         "FOB with bronchoalveolar lavage (BAL)": "Minimal",
         "Thoracentesis": "Low-Moderate",
         "FOB with bronchial brushing (simple case)": "Low-Moderate",
-        "Endobronchial ultrasound (EBUS) with transbronchial needle aspiration (TBNA) (simple case)": "Low-Moderate",
+        "EBUS with TBNA (simple case)": "Low-Moderate",
         "Pleuroscopy without biopsy": "Low-Moderate",
-        "FOB with transbronchial lung biopsy or bronchial biopsy": "High",
-        "Endobronchial ultrasound (EBUS) with biopsy": "High",
+        "FOB with TBB or bronchial biopsy": "High",
+        "EBUS with biopsy": "High",
         "Rigid bronchoscopy with endobronchial treatment with tumor removal (hot/cold therapy, balloon, stent)": "High",
         "Transthoracic lung biopsy (CT-guided or ultrasound-guided)": "High",
         "Closed needle pleural biopsy": "High",
         "Chest tube insertion": "High",
         "Pleuroscopy with biopsy": "High",
-        "Percutaneous dilatational tracheostomy": "High"
+        "Tracheostomy, percutaneous": "High"
     },
     "Gastrointestinal Interventions (ระบบทางเดินอาหาร)": {
         "Endoscopy without biopsy/resection, abdominal paracentesis, manometry, pH monitoring, video capsule": "Minimal",
