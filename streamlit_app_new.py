@@ -344,26 +344,39 @@ procedures_data = {
         "Tracheostomy, percutaneous": "High"
     },
     "Gastrointestinal Interventions (ระบบทางเดินอาหาร)": {
-        "Endoscopy without biopsy/resection, abdominal paracentesis, manometry, pH monitoring, video capsule": "Minimal",
+        "Endoscopy without biopsy/resection": "Minimal",
+        "Abdominal paracentesis": "Minimal",
+        "Manometry": "Minimal",
+        "pH monitoring": "Minimal",
+        "Video capsule": "Minimal",
         "Endoscopy with biopsy": "Low-Moderate",
         "Complex endoscopy (ERCP with sphincterotomy)": "High",
-        "Polypectomy, PEG (Percutaneous Endoscopic Gastrostomy)": "High",
-        "Liver biopsy, treatment of varices, POEM (Peroral Endoscopic Myotomy)": "High",
-        "Balloon dilation, EUS-guided biliary drainage": "High",
+        "Polypectomy": "High",
+        "PEG (Percutaneous Endoscopic Gastrostomy)": "High",
+        "Liver biopsy": "High",
+        "Treatment of varices": "High",
+        "POEM (Peroral Endoscopic Myotomy)": "High",
+        "Balloon dilation": "High",
+        "EUS-guided biliary drainage": "High",
         "EUS-FNA (Endoscopic ultrasound with fine needle aspiration)": "High"
     },
     "Cardiovascular Interventions (ระบบหัวใจและหลอดเลือด)": {
         "Pacemaker or cardioverter defibrillator device implantation (warfarin)": "Minimal",
         "Pacemaker or cardioverter defibrillator device implantation (DOACs)": "Low-Moderate",
-        "Coronary angiography, electrophysiological study (EPS) or catheter ablation (simple case)": "Low-Moderate",
-        "TAVI, pericardiocentesis": "High"
+        "Coronary angiography": "Low-Moderate",
+        "Electrophysiological study (EPS) or catheter ablation (simple case)": "Low-Moderate",
+        "TAVI": "High",
+        "Pericardiocentesis": "High"
     },
     "Others (หัตถการอื่นๆ)": {
         "Dental interventions (extraction 1-3 teeth, paradental surgery, incision of abscess, implants, restorations)": "Minimal",
-        "Arthrocentesis, intraarticular injection": "Minimal",
+        "Arthrocentesis": "Minimal",
+        "Intraarticular injection": "Minimal",
         "Bone marrow aspiration/biopsy": "Minimal",
-        "PICC line insertion, A-line insertion": "Minimal",
-        "Central venous catheter insertion, double lumen catheter insertion": "Low-Moderate",
+        "PICC line insertion": "Minimal",
+        "A-line insertion": "Minimal",
+        "Central venous catheter insertion": "Low-Moderate",
+        "Double lumen catheter insertion": "Low-Moderate",
         "Thyroid with fine needle aspiration (FNA)": "Low-Moderate",
         "Lumbar puncture": "High",
         "Kidney biopsy": "High"
